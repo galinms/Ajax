@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Climate Chart</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="Parent">
+        <div class="child1">
+            <center>
+                <canvas id="line-chart"></canvas>
+            </center>
+        </div>
+
+        <div class="child2">
+            <center>
+                <h3>Temperature</h3>
+
+                <div class="city-picker">
+                    <label for="city-select">Город:</label>
+                    <select id="city-select"></select>
+                </div>
+
+                <table id="my_data" cellpadding="7"></table>
+            </center>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
